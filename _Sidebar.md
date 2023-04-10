@@ -1,7 +1,7 @@
 ## 🗓️ 주차별 정리
 
 <details>
-  <summary>사용자 수에 따른 규모 확장성 </summary>
+  <summary>1. 사용자 수에 따른 규모 확장성 </summary>
   <ul>
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EB%8B%A8%EC%9D%BC-%EC%84%9C%EB%B2%84">단일서버</a></li>
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4">데이터베이스</a></li>
@@ -12,6 +12,16 @@
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%81%90">메시지 큐</a></li>
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EB%A1%9C%EA%B7%B8,-%EB%A9%94%ED%8A%B8%EB%A6%AD-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%9E%90%EB%8F%99%ED%99%94">로그, 메트릭 그리고 자동화</a></li>
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B7%9C%EB%AA%A8-%ED%99%95%EC%9E%A5">데이터베이스의 규모 확장</a></li>
+  </ul>
+</details>
+<details>
+  <summary>2. 개략적인 규모 추정 </summary>
+  <ul>
+    <li><a href="#">2의 제곱수</a></li>
+    <li><a href="#">모든 프로그래머가 알아야 하는 응답지연 값</a></li>
+    <li><a href="#">가용성에 관계된 수치들</a></li>
+    <li><a href="#">예제 : 트위터 QPS와 저장소 요구량 측정</a></li>
+    <li><a href="#">팁</a></li>
   </ul>
 </details>
 
