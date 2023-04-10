@@ -63,3 +63,8 @@
 > master가 다운되면 데이터의 정합성에 문제가 발생할 수 있다.(master 와 slave 간 실시간으로 동기화 되지 않기 때문) 이러한 문제를 해결하기 위해 복구 스크립트(recovery script)를 돌려서 추가해야 한다.
 > 이러한 상황을 유연하게 대처하려면 다중 마스터(multi-master)나 원형 다중화(circular replication) 방식을 도입하는 것도 방법이다.
 
+### 사용 경험
+
+<img width="778" alt="image" src="https://user-images.githubusercontent.com/92219795/230907988-1bf3fb9b-52f1-4d6e-b448-81286ce88e29.png">
+
+
