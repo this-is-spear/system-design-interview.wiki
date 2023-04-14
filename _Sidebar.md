@@ -17,8 +17,7 @@
 <details>
   <summary>2. 개략적인 규모 추정 </summary>
   <ul>
-    <li><a href="#">2의 제곱수</a></li>
-    <li><a href="#">모든 프로그래머가 알아야 하는 응답지연 값</a></li>
+    <li><a href="#">응답지연 값</a></li>
     <li><a href="#">가용성에 관계된 수치들</a></li>
     <li><a href="#">예제 : 트위터 QPS와 저장소 요구량 측정</a></li>
     <li><a href="#">팁</a></li>
