@@ -17,7 +17,7 @@
 <details>
   <summary>2. 개략적인 규모 추정 </summary>
   <ul>
-    <li><a href="#">응답지연 값</a></li>
+    <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EC%9D%91%EB%8B%B5-%EC%A7%80%EC%97%B0-%EA%B0%92">응답지연 값</a></li>
     <li><a href="#">가용성에 관계된 수치들</a></li>
     <li><a href="#">예제 : 트위터 QPS와 저장소 요구량 측정</a></li>
     <li><a href="#">팁</a></li>
