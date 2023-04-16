@@ -21,4 +21,11 @@
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%ED%8A%B8%EC%9C%84%ED%84%B0-QPS%EC%99%80-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%9A%94%EA%B5%AC%EB%9F%89-%EC%B6%94%EC%A0%95%EA%B3%BC-%ED%8C%81">예제 : 트위터 QPS와 저장소 요구량 추정과 팁</a></li>
   </ul>
 </details>
+<details>
+  <summary>3. 시스템 설계 면접 공략법 </summary>
+  <ul>
+    <li><a href="#">시스템 설계 면접 팁</a></li>
+    <li><a href="#">효과적 면접을 위한 4 단계 접근법</a></li>
+  </ul>
+</details>
 
