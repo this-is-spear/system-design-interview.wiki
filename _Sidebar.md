@@ -24,7 +24,7 @@
 <details>
   <summary>3. 시스템 설계 면접 공략법 </summary>
   <ul>
-    <li><a href="#">시스템 설계 면접 팁</a></li>
+    <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84-%EB%A9%B4%EC%A0%91-%ED%8C%81">시스템 설계 면접 팁</a></li>
     <li><a href="#">효과적 면접을 위한 4 단계 접근법</a></li>
   </ul>
 </details>
