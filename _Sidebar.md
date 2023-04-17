@@ -19,7 +19,7 @@
   <ul>
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EC%9D%91%EB%8B%B5-%EC%A7%80%EC%97%B0-%EA%B0%92%EA%B3%BC-%EA%B0%80%EC%9A%A9%EC%84%B1">응답지연 값과 가용성</a></li>
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%ED%8A%B8%EC%9C%84%ED%84%B0-QPS%EC%99%80-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%9A%94%EA%B5%AC%EB%9F%89-%EC%B6%94%EC%A0%95%EA%B3%BC-%ED%8C%81">예제 : 트위터 QPS와 저장소 요구량 추정과 팁</a></li>
-    <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EB%94%94%EC%8A%A4%ED%81%AC-%ED%83%90%EC%83%89%EC%9D%84-%ED%94%BC%ED%95%98%EB%9D%BC%EB%8A%94-%EB%A7%90%EC%9D%98-%EC%9D%98%EB%AF%B8%EB%A5%BC-%EB%AC%BC%EB%A6%AC%EC%A0%81%EC%9D%B8-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C-%EC%84%A4%EB%AA%85%ED%95%B4%EB%B3%B4%EA%B2%A0%EC%8A%B5%EB%8B%88%EB%8B%A4."> 참고 자료 : 디스크 탐색</a></li>
+    <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EB%94%94%EC%8A%A4%ED%81%AC-%ED%83%90%EC%83%89%EC%9D%84-%ED%94%BC%ED%95%98%EB%9D%BC%EB%8A%94-%EB%A7%90%EC%9D%98-%EC%9D%98%EB%AF%B8%EB%A5%BC-%EB%AC%BC%EB%A6%AC%EC%A0%81%EC%9D%B8-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C-%EC%84%A4%EB%AA%85%ED%95%B4%EB%B3%B4%EA%B2%A0%EC%8A%B5%EB%8B%88%EB%8B%A4."> 추가 공유 자료 : 디스크 탐색</a></li>
   </ul>
 </details>
 <details>
