@@ -31,4 +31,15 @@
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%ED%9A%A8%EA%B3%BC%EC%A0%81-%EB%A9%B4%EC%A0%91%EC%9D%84-%EC%9C%84%ED%95%9C-4-%EB%8B%A8%EA%B3%84-%EC%A0%91%EA%B7%BC%EB%B2%95">효과적 면접을 위한 4 단계 접근법</a></li>
   </ul>
 </details>
-
+<details>
+  <summary>4. 처리율 제한 장치의 설계</summary>
+  <ul>
+    <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EC%B2%98%EB%A6%AC%EC%9C%A8-%EC%A0%9C%ED%95%9C-%EC%9E%A5%EC%B9%98%EC%9D%98-%EC%84%A4%EA%B3%84">처리율 제한 장치의 설계</a></li>
+  </ul>
+</details>
+<details>
+  <summary>5. 안정 해시 설계</summary>
+  <ul>
+    <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EC%95%88%EC%A0%95-%ED%95%B4%EC%8B%9C-%EC%84%A4%EA%B3%84">안정 해시 설계</a></li>
+  </ul>
+</details>
