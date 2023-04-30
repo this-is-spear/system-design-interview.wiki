@@ -43,3 +43,15 @@
     <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%EC%95%88%EC%A0%95-%ED%95%B4%EC%8B%9C-%EC%84%A4%EA%B3%84">안정 해시 설계</a></li>
   </ul>
 </details>
+<details>
+  <summary>6. 키-값 저장소 설계</summary>
+  <ul>
+    <li><a href="https://github.com/this-is-spear/system-design-interview/wiki/%ED%82%A4-%EA%B0%92-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%84%A4%EA%B3%84">키-값 저장소 설계</a></li>
+  </ul>
+</details>
+<details>
+  <summary>7. 분산 시스템을 위한 유일 ID 생성기 설계</summary>
+  <ul>
+    <li><a href="">분산 시스템을 위한 유일 ID 생성기 설계</a></li>
+  </ul>
+</details>
