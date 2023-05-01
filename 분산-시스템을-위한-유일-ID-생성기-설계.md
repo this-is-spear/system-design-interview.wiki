@@ -111,3 +111,15 @@ UUID를 통한 ID 생성의 장단점은 다음과 같다.
 	- 동시성이 낮고 수명이 긴 애플리케이션이라면 일련번호 길이를 줄이고 타임스탬프 길이를 늘리는 것이 효과적일 수 있다.
 - 고가용성
 	- ID 생성기는 필수 불가결(mission critical) 컴포넌트이므로 아주 높은 가용성을 제공해야 한다.
+
+> **NTP** ( Network **Time Protocol** )는 패킷 전환 , 가변 대기 시간 데이터 네트워크를 통해 컴퓨터 시스템 간의 시간 동기화를 위한 네트워킹 프로토콜이다. 가변 [네트워크 대기 시간](https://en.wikipedia.org/wiki/Network_latency "네트워크 대기 시간") 의 영향을 완화하도록 설계되었다.  구현은 `포트 번호 123`에서 사용자 데이터그램 프로토콜 (UDP) 을 사용하여 타임스탬프를 송수신한다.
+> <img width="1406" alt="스크린샷 2023-05-01 오후 8 56 55" src="https://user-images.githubusercontent.com/92219795/235448558-5fa00f45-cafb-41fe-8733-d0ed96934041.png">
+
+
+### 참고자료
+
+- [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier)
+- [Ticket Servers: Distributed Unique Primary Keys on the Cheap](https://code.flickr.net/2010/02/08/ticket-servers-distributed-unique-primary-keys-on-the-cheap/)
+- [Announcing Snowflake](https://blog.twitter.com/engineering/en_us/a/2010/announcing-snowflake)
+- [Network Time Protocol](https://en.wikipedia.org/wiki/Network_Time_Protocol)
+
